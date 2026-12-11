@@ -466,7 +466,7 @@ Contains project input/configuration structures used by the pipeline.
 
 ## 📸 Interface
 
-![Application Interface](interface.png)
+![Application Interface](https://github.com/AnujrajShrestha/readme_file_maker/tree/main/interfaces)
 
 ---
 
